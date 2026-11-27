@@ -11,21 +11,15 @@ Admin loader, PUBG, INSERT, F3. Windows 10/11, Steam.
 
 ## Notes
 
-## Notes
-
 - keep loader and config.json together
 - close other overlays before attaching
 - first launch after a patch is slower while offsets load
 
 ## Compatibility
 
-## Compatibility
-
 - Windows 10 21H2 and newer, Windows 11
 - borderless and windowed fullscreen
 - 16:9 and 21:9, DPI up to 150%
-
-## FAQ
 
 ## FAQ
 
@@ -39,8 +33,6 @@ Admin loader, PUBG, INSERT, F3. Windows 10/11, Steam.
 
 ## Visual tuning
 
-## Visual tuning
-
 | Parameter | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | range | 500 | 50-900 | render distance |
@@ -48,8 +40,6 @@ Admin loader, PUBG, INSERT, F3. Windows 10/11, Steam.
 | health | on | on/off | left bar |
 | team filter | on | on/off | skip teammates |
 | streamproof | on | on/off | capture safety |
-
-## Troubleshooting
 
 ## Troubleshooting
 
@@ -62,8 +52,6 @@ Admin loader, PUBG, INSERT, F3. Windows 10/11, Steam.
 **Values wrong after patch.** Offsets are version bound, wait for a new build.
 
 **OBS flicker.** Streamproof on plus game capture.
-
-## Architecture
 
 ## Architecture
 
